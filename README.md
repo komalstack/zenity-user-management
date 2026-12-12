@@ -65,10 +65,19 @@ Execute the script:
 The GUI will prompt for:
 
 1. Username
+<img width="966" height="606" alt="Screenshot 2026-12-12 153256" src="https://github.com/user-attachments/assets/fe508245-e9a0-4373-9f3e-25ce2cc83317" />
+
 2. Password
+   <img width="977" height="641" alt="Screenshot 2026-12-12 153306" src="https://github.com/user-attachments/assets/6f1cff83-9ab8-4791-936f-605f21d0756e" />
+
 3. Group name
+   <img width="976" height="627" alt="Screenshot 2026-12-12 153320" src="https://github.com/user-attachments/assets/b096fd3a-484a-4585-be23-d67f5fd15a4e" />
+
 4. UID
+   <img width="968" height="605" alt="Screenshot 2026-12-12 153331" src="https://github.com/user-attachments/assets/6f9a6d80-8256-48b0-af9d-6d70e3883900" />
+
 5. Home directory
+<img width="970" height="582" alt="Screenshot 2026-12-12 153344" src="https://github.com/user-attachments/assets/02648aff-6664-49bb-9859-1da5cc599a3c" />
 
 The script checks whether the specified group exists. If it doesn't, it creates the group before creating the user.
 
@@ -79,6 +88,7 @@ Verify the newly created user:
 ```bash
 id username
 ```
+<img width="845" height="112" alt="Screenshot 2026-12-12 153421" src="https://github.com/user-attachments/assets/217042a0-f872-44fc-942d-75179fd83e9b" />
 
 Verify the group:
 
@@ -91,6 +101,7 @@ Verify the home directory:
 ```bash
 ls -ld /home/username
 ```
+<img width="963" height="472" alt="Screenshot 2026-12-12 153450" src="https://github.com/user-attachments/assets/9158db01-6182-4327-8321-3eb88c32271e" />
 
 ## Learning Outcomes
 
